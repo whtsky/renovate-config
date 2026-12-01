@@ -53,6 +53,17 @@
       "matchDatasources": ["pypi"],
       "matchPackageNames": ["cython", "Cython"],
       "matchUpdateTypes": ["minor", "patch"],
+      "groupName": "Cython",
+      "groupSlug": "cython",
+      "automerge": true,
+      "automergeType": "pr",
+      "platformAutomerge": false
+    },
+    {
+      "description": "Automerge non-major PEP 735 dependency group updates after checks pass",
+      "matchManagers": ["pep621"],
+      "matchDepTypes": ["dependency-groups"],
+      "matchUpdateTypes": ["minor", "patch"],
       "automerge": true,
       "automergeType": "pr",
       "platformAutomerge": false
