@@ -61,7 +61,7 @@
     },
     {
       "description": "Automerge non-major PEP 735 dependency group updates after checks pass",
-      "matchManagers": ["pep621"],
+      "matchManagers": ["pep621", "poetry"],
       "matchDepTypes": ["dependency-groups"],
       "matchUpdateTypes": ["minor", "patch"],
       "automerge": true,
